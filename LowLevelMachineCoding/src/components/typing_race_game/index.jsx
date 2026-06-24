@@ -29,7 +29,8 @@ function TypingRaceGame() {
     }, [stopTyping])
 
     useEffect(() => {
-        if (typedChars.length && stopTyping == false && !speed) {
+        if (typedChars.length && stopTyping == false && !
+            speed) {
             typingStartedRef.current = Date.now();
             setTimeout(() => {
                 setStopTyping(true);
