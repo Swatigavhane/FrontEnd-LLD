@@ -1,0 +1,40 @@
+.backdrop {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: 1px solid slategray;
+    border-radius: 8px;
+}
+.modal {
+    background-color: #FFF;
+    display: flex;
+    flex-direction: column;
+    min-width: 300px;
+    min-height: 300px;
+}
+.modal .content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.modal .footer {
+    padding: 10px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 20px;
+    border-top: 1px solid slategray;
+}
+.modal .header {
+    border-bottom: 1px solid slategray;
+    height: 50px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.close-action {
+    cursor: pointer;
+}

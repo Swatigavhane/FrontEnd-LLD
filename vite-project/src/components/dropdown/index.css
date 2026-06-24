@@ -1,0 +1,55 @@
+.select-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 45px;
+    width: 100%;
+    border: 1px solid slategray;
+    border-radius: 8px;
+    padding-bottom: 10px;
+    position: relative;
+    box-sizing: border-box;
+}
+.select-wrapper .input {
+    display: flex;
+    border: none;
+    height: 30px;
+    width: 100%;
+    font-size: 16px;
+    padding: 6px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.select-wrapper .input input {
+    height: 100%;
+    flex: 1;
+    margin-left: 0px;
+}
+.select-wrapper .icon {
+    width: 24px;
+    height: 24px;
+    padding: 6px;
+    font-size: 20px;
+    margin-right: 6px;
+}
+.select-wrapper .options {
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 50px);
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    overflow-y: scroll;
+}
+.select-wrapper .options .option {
+    height: 30px;
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border-bottom: 1px solid slategray;
+    font-size: 16px;
+}
+.selected {
+
+}

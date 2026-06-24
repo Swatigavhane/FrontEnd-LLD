@@ -1,0 +1,19 @@
+.container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.container .sqaure {
+    height: 90px;
+    width: 80px;
+    border: 1px solid black;
+    background-color: #FFF;
+}
+.container .sqaure.clicked {
+    background-color: green;
+}
+.container .sqaure.mar-40 {
+    margin-left: 80px;
+}

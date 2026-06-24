@@ -1,0 +1,36 @@
+.paragraph-container {
+    display: flex;
+    width: 80vw;
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+.paragraph-container .paragraph {
+    color: darkslategray;
+}
+.paragraph-container .paragraph .typed {
+    color: whitesmoke;
+}
+.paragraph-container .paragraph .incorrect {
+    color: darkred;
+}
+.paragraph-container .paragraph .blinking {
+    height: 16px;
+    background-color: darkgray;
+    content: "";
+    display: inline-block;
+    width: 2px;
+    animation: blink 1s infinite ease-in-out;
+    line-height: 1rem;
+}
+@keyframes blink {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
